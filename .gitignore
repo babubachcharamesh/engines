@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets (never commit these)
+.env
+secrets.toml
+.streamlit/secrets.toml
+
+# uv lock (optional – include for reproducible installs, exclude if preferred)
+# uv.lock
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# assets/images is intentionally tracked by Git for Streamlit Cloud deployment
+# Do NOT add assets/ to this file
